@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+
+@layer components{
+  .nav-links{
+    font-size : large;
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+  }
+  .nav-links:hover{
+    transform: scale(1.05);
+    color : grey;
+  }
+
+  .mainButtons{
+    @apply py-2.5 px-6 rounded-4xl flex items-center
+  }
+
+  .searchAreaEffects{
+    @apply bg-transparent border border-gray-500   
+  }
+
+  .buttonBlSearch{
+    @apply bg-transparent px-3.5 py-[1.75px] rounded-4xl border-2 border-gray-200 text-gray-600 font-light ;
+  }
+}
+
+@font-face {
+  font-family: 'Graphik';
+  src: url('./assets/fonts/Graphik.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
